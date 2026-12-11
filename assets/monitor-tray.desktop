@@ -1,0 +1,17 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Display Control
+GenericName=Monitor Brightness & Contrast Controller
+Comment=Control external monitor brightness and contrast via DDC/CI from the system tray
+# If installed in a virtualenv (.venv), replace both paths below with the full
+# path to .venv/bin/monitor-tray (quote Exec= if the path contains spaces).
+TryExec=monitor-tray
+Exec=monitor-tray
+Icon=video-display
+Terminal=false
+Categories=Utility;Settings;HardwareSettings;
+StartupNotify=false
+X-GNOME-Autostart-enabled=true
+X-GNOME-Autostart-Delay=5
+X-KDE-autostart-after=panel
